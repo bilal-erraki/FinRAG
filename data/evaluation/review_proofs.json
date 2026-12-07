@@ -1,0 +1,49 @@
+{
+  "m_assets": [
+    {"chunk_id":"952404c2-7a44-5741-8264-970c66e69194","page":80,"label":"Consolidated","note":"Rapprochement des actifs sectoriels avec le total consolidé, colonne 2024."}
+  ],
+  "g_cloud": [
+    {"chunk_id":"cc2bb665-2de5-58f3-8a0e-2ff1772d7d16","page":89,"label":"Google Cloud","note":"Informations sectorielles, section Revenues, colonne 2024."}
+  ],
+  "a_net": [
+    {"chunk_id":"7590cc76-4eb5-5740-9315-a7c32ac451d9","page":33,"label":"Net income","note":"Bénéfice net repris en tête de l’état du résultat global, colonne 2024."},
+    {"chunk_id":"ce84e461-dbf0-5cef-8609-9719641d4058","page":39,"label":"Net income","note":"Note 3, bénéfice net utilisé comme numérateur du bénéfice par action, colonne 2024."}
+  ],
+  "g_net": [
+    {"chunk_id":"ed9b1d11-9d0c-53c0-a7c0-3cdc551626ac","page":55,"label":"Net income","note":"Bénéfice net repris en tête de l’état du résultat global, colonne 2024."}
+  ],
+  "g_tax": [
+    {"chunk_id":"092fad3d-a169-5285-b260-676f1e9e4d27","page":41,"label":"Provision for income taxes","note":"Analyse du taux effectif, tableau comparatif 2023–2024, charge d’impôts."}
+  ],
+  "g_pretax": [
+    {"chunk_id":"092fad3d-a169-5285-b260-676f1e9e4d27","page":41,"label":"Income before provision for income taxes","note":"Analyse du taux effectif, tableau comparatif 2023–2024, résultat avant impôts."}
+  ],
+  "m_tech": [
+    {"chunk_id":"f82196c7-e164-5b89-afe6-6db7e2471403","page":37,"label":"Technology and infrastructure","note":"Détail des charges d’exploitation, colonne 2024."}
+  ],
+  "m_north": [
+    {"chunk_id":"a862639f-aa87-5287-8a80-f41e61dd23f1","page":78,"label":"Net sales","note":"Note sur les segments, bloc North America, colonne 2024."}
+  ],
+  "m_intl": [
+    {"chunk_id":"a862639f-aa87-5287-8a80-f41e61dd23f1","page":78,"label":"Net sales","note":"Note sur les segments, bloc International, colonne 2024."}
+  ],
+  "g_sales": [
+    {"chunk_id":"cc2bb665-2de5-58f3-8a0e-2ff1772d7d16","page":89,"label":"Total revenues","note":"Rapprochement des revenus sectoriels avec les revenus consolidés, colonne 2024."}
+  ],
+  "m_awsop": [
+    {"chunk_id":"a862639f-aa87-5287-8a80-f41e61dd23f1","page":78,"label":"Operating income","note":"Note sur les segments, ligne du résultat opérationnel dans le bloc AWS, colonne 2024."}
+  ],
+  "a_sales": [
+    {"chunk_id":"88e2789e-d1f3-5547-bb2d-7ebcb000e39e","page":25,"label":"Total net sales","note":"Ventes nettes mondiales après détail par zone géographique, colonne 2024."},
+    {"chunk_id":"8438ee5f-8e3a-5bf4-92bd-a0aae85597b2","page":38,"label":"Total net sales","note":"Note sur les revenus, total après ventilation par catégorie, colonne 2024."}
+  ],
+  "a_ipad": [
+    {"chunk_id":"8438ee5f-8e3a-5bf4-92bd-a0aae85597b2","page":38,"label":"iPad","note":"Note sur les revenus, chiffre de ventes iPad, colonne 2024."}
+  ],
+  "a_mac": [
+    {"chunk_id":"8438ee5f-8e3a-5bf4-92bd-a0aae85597b2","page":38,"label":"Mac","note":"Note sur les revenus, chiffre de ventes Mac, colonne 2024."}
+  ],
+  "m_debt": [
+    {"chunk_id":"3acc16f7-6b27-5a59-bdd0-9585aeab8f3f","page":69,"label":"Long-term debt","note":"Note 6 sur la dette, dette à long terme après déduction de la part courante, colonne 2024."}
+  ]
+}

@@ -1,0 +1,10 @@
+name: finrag
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  # Dépendances CPU, évaluation et interface Streamlit dans le fichier partagé.
+  - pip:
+      - -r requirements.txt

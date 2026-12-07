@@ -1,0 +1,79 @@
+[data-testid="stMainBlockContainer"] {
+    max-width: 76rem;
+    padding-top: 2.15rem;
+}
+[data-testid="stHeader"] {
+    background: rgba(245, 247, 251, .94);
+}
+[data-testid="stSidebar"] {
+    border-right: 1px solid #dce4ee;
+}
+.finrag-brand {
+    display: flex;
+    align-items: center;
+    gap: .72rem;
+    padding: .2rem 0 .3rem;
+}
+.finrag-mark {
+    display: grid;
+    place-items: center;
+    width: 2.45rem;
+    height: 2.45rem;
+    border-radius: .68rem;
+    background: #11243d;
+    color: #d7f0e9;
+    font-weight: 750;
+    letter-spacing: -.05em;
+}
+.finrag-brand-name {
+    color: #11243d;
+    font-size: 1.28rem;
+    font-weight: 760;
+    letter-spacing: -.045em;
+    line-height: 1.13;
+}
+.finrag-brand-subtitle {
+    color: #526780;
+    font-size: .78rem;
+}
+.finrag-banner {
+    background-color: #11243d;
+    background-image: radial-gradient(ellipse at 100% 0, #29545c 0, transparent 51%);
+    border: 1px solid #203855;
+    border-radius: 1rem;
+    padding: clamp(1.3rem, 3vw, 2.45rem);
+    margin-bottom: .3rem;
+}
+.finrag-banner h1 {
+    margin: 0;
+    padding: 0;
+    color: #fbfdff;
+    font-size: clamp(1.9rem, 5vw, 3.05rem);
+    font-weight: 710;
+    letter-spacing: -.047em;
+    line-height: 1.08;
+}
+.finrag-banner p {
+    margin: .75rem 0 0;
+    max-width: 42rem;
+    color: #d6e4f1;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+[data-testid="stMetric"] {
+    background: #fff;
+}
+[data-testid="stChatMessage"] {
+    background: #ffffff;
+    border: 1px solid #dce4ee;
+    border-radius: .85rem;
+}
+[data-testid="stChatMessageContent"] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 4.15rem;
+    }
+}

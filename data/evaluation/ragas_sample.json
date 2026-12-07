@@ -1,0 +1,14 @@
+{
+  "dataset_sha256": "8835295871c95b8c0c42f0dcd3280e153a267faed75e02c0ad8d27ae2162b906",
+  "ids": [
+    "C04",
+    "C05",
+    "P02",
+    "P03",
+    "D11",
+    "D16",
+    "N10",
+    "N09"
+  ],
+  "selection": "one_per_language_and_category"
+}

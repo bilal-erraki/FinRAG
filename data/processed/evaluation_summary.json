@@ -1,0 +1,819 @@
+{
+  "dataset_sha256": "8835295871c95b8c0c42f0dcd3280e153a267faed75e02c0ad8d27ae2162b906",
+  "architectures": {
+    "vector": {
+      "by_language": {
+        "fr": {
+          "hit_5": 0.3,
+          "mrr_5": 0.12666666666666668,
+          "all_proofs_5": 0.3,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "unjustified_refusal": 10,
+            "correct": 9,
+            "correct_refusal": 5,
+            "incorrect_accepted": 1
+          }
+        },
+        "en": {
+          "hit_5": 0.45,
+          "mrr_5": 0.385,
+          "all_proofs_5": 0.45,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "unjustified_refusal": 9,
+            "correct_refusal": 5,
+            "correct": 10,
+            "incorrect_accepted": 1
+          }
+        }
+      },
+      "by_category": {
+        "extraction": {
+          "hit_5": 0.45,
+          "mrr_5": 0.28250000000000003,
+          "all_proofs_5": 0.45,
+          "answerable": 20,
+          "unanswerable": 0,
+          "verdicts": {
+            "unjustified_refusal": 6,
+            "correct": 12,
+            "incorrect_accepted": 2
+          }
+        },
+        "comparison": {
+          "hit_5": 0.2,
+          "mrr_5": 0.2,
+          "all_proofs_5": 0.2,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "unjustified_refusal": 8,
+            "correct": 2
+          }
+        },
+        "calculation": {
+          "hit_5": 0.4,
+          "mrr_5": 0.2583333333333333,
+          "all_proofs_5": 0.4,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 5,
+            "unjustified_refusal": 5
+          }
+        },
+        "unanswerable": {
+          "hit_5": null,
+          "mrr_5": null,
+          "all_proofs_5": null,
+          "answerable": 0,
+          "unanswerable": 10,
+          "verdicts": {
+            "correct_refusal": 10
+          }
+        }
+      },
+      "components": {
+        "total": {
+          "n": 50,
+          "median": 0.03429569999570958,
+          "p95": 0.0532990149804391
+        },
+        "vector": {
+          "n": 50,
+          "median": 0.03426360001321882,
+          "p95": 0.053276045006350616
+        }
+      },
+      "french_translation_cached": null,
+      "generation": {
+        "n": 50,
+        "median": 1.3328620000102092,
+        "p95": 7.8710461899871005
+      },
+      "ragas": {
+        "context_precision": {
+          "mean": 0.249999999975,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.249999999975
+        },
+        "context_recall": {
+          "mean": 0.3333333333333333,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.3333333333333333
+        },
+        "faithfulness": {
+          "mean": 0.75,
+          "scored": 2,
+          "total": 8,
+          "eligible": 2,
+          "missing": {
+            "response_insufficient_evidence": 6
+          },
+          "paired_n": 2,
+          "paired_mean": 0.75
+        },
+        "answer_relevancy": {
+          "mean": 0.939586257157869,
+          "scored": 2,
+          "total": 8,
+          "eligible": 2,
+          "missing": {
+            "response_insufficient_evidence": 6
+          },
+          "paired_n": 2,
+          "paired_mean": 0.939586257157869
+        }
+      }
+    },
+    "hybrid": {
+      "by_language": {
+        "fr": {
+          "hit_5": 0.25,
+          "mrr_5": 0.11833333333333332,
+          "all_proofs_5": 0.2,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "unjustified_refusal": 13,
+            "correct": 7,
+            "correct_refusal": 5
+          }
+        },
+        "en": {
+          "hit_5": 0.6,
+          "mrr_5": 0.4333333333333333,
+          "all_proofs_5": 0.5,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 11,
+            "correct_refusal": 5,
+            "unjustified_refusal": 7,
+            "incorrect_accepted": 2
+          }
+        }
+      },
+      "by_category": {
+        "extraction": {
+          "hit_5": 0.45,
+          "mrr_5": 0.26,
+          "all_proofs_5": 0.45,
+          "answerable": 20,
+          "unanswerable": 0,
+          "verdicts": {
+            "unjustified_refusal": 8,
+            "correct": 11,
+            "incorrect_accepted": 1
+          }
+        },
+        "comparison": {
+          "hit_5": 0.4,
+          "mrr_5": 0.2583333333333333,
+          "all_proofs_5": 0.2,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 4,
+            "unjustified_refusal": 6
+          }
+        },
+        "calculation": {
+          "hit_5": 0.4,
+          "mrr_5": 0.325,
+          "all_proofs_5": 0.3,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "unjustified_refusal": 6,
+            "correct": 3,
+            "incorrect_accepted": 1
+          }
+        },
+        "unanswerable": {
+          "hit_5": null,
+          "mrr_5": null,
+          "all_proofs_5": null,
+          "answerable": 0,
+          "unanswerable": 10,
+          "verdicts": {
+            "correct_refusal": 10
+          }
+        }
+      },
+      "components": {
+        "bm25": {
+          "n": 50,
+          "median": 0.006036549981217831,
+          "p95": 0.00903706997341942
+        },
+        "rrf": {
+          "n": 50,
+          "median": 0.0010086499678436667,
+          "p95": 0.001671969989547506
+        },
+        "total": {
+          "n": 50,
+          "median": 0.03855829997337423,
+          "p95": 0.054517355043208225
+        },
+        "vector": {
+          "n": 50,
+          "median": 0.03183135000290349,
+          "p95": 0.0445702049852116
+        }
+      },
+      "french_translation_cached": null,
+      "generation": {
+        "n": 50,
+        "median": 1.3595086999703199,
+        "p95": 5.528402975029894
+      },
+      "ragas": {
+        "context_precision": {
+          "mean": 0.3333333333,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.3333333333
+        },
+        "context_recall": {
+          "mean": 0.5833333333333334,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.5833333333333334
+        },
+        "faithfulness": {
+          "mean": 1.0,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_insufficient_evidence": 5
+          },
+          "paired_n": 2,
+          "paired_mean": 1.0
+        },
+        "answer_relevancy": {
+          "mean": 0.9316736587068775,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_insufficient_evidence": 5
+          },
+          "paired_n": 2,
+          "paired_mean": 0.938161295477016
+        }
+      }
+    },
+    "hybrid_en": {
+      "by_language": {
+        "fr": {
+          "hit_5": 0.7,
+          "mrr_5": 0.3658333333333333,
+          "all_proofs_5": 0.6,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 16,
+            "correct_refusal": 5,
+            "unjustified_refusal": 4
+          }
+        },
+        "en": {
+          "hit_5": 0.6,
+          "mrr_5": 0.4333333333333333,
+          "all_proofs_5": 0.5,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 11,
+            "correct_refusal": 5,
+            "unjustified_refusal": 7,
+            "incorrect_accepted": 2
+          }
+        }
+      },
+      "by_category": {
+        "extraction": {
+          "hit_5": 0.65,
+          "mrr_5": 0.3825,
+          "all_proofs_5": 0.65,
+          "answerable": 20,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 17,
+            "unjustified_refusal": 2,
+            "incorrect_accepted": 1
+          }
+        },
+        "comparison": {
+          "hit_5": 0.7,
+          "mrr_5": 0.375,
+          "all_proofs_5": 0.4,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 5,
+            "unjustified_refusal": 5
+          }
+        },
+        "calculation": {
+          "hit_5": 0.6,
+          "mrr_5": 0.45833333333333337,
+          "all_proofs_5": 0.5,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 5,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 1
+          }
+        },
+        "unanswerable": {
+          "hit_5": null,
+          "mrr_5": null,
+          "all_proofs_5": null,
+          "answerable": 0,
+          "unanswerable": 10,
+          "verdicts": {
+            "correct_refusal": 10
+          }
+        }
+      },
+      "components": {
+        "bm25": {
+          "n": 50,
+          "median": 0.006336649967124686,
+          "p95": 0.010034825012553483
+        },
+        "rrf": {
+          "n": 50,
+          "median": 0.0009614999871701002,
+          "p95": 0.0016878049966180698
+        },
+        "total": {
+          "n": 50,
+          "median": 0.03906604999792762,
+          "p95": 0.054457494980306366
+        },
+        "translation": {
+          "n": 25,
+          "median": 0.001982000016141683,
+          "p95": 0.002576060011051595
+        },
+        "vector": {
+          "n": 50,
+          "median": 0.03139615000691265,
+          "p95": 0.04175575498666149
+        }
+      },
+      "french_translation_cached": {
+        "n": 25,
+        "median": 0.001982000016141683,
+        "p95": 0.002576060011051595
+      },
+      "generation": {
+        "n": 25,
+        "median": 1.3893811000161804,
+        "p95": 3.9824857200146653
+      },
+      "ragas": {
+        "context_precision": {
+          "mean": 0.38888888885,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.38888888885
+        },
+        "context_recall": {
+          "mean": 0.8333333333333334,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.8333333333333334
+        },
+        "faithfulness": {
+          "mean": 1.0,
+          "scored": 5,
+          "total": 8,
+          "eligible": 5,
+          "missing": {
+            "response_insufficient_evidence": 3
+          },
+          "paired_n": 2,
+          "paired_mean": 1.0
+        },
+        "answer_relevancy": {
+          "mean": 0.9310898288055081,
+          "scored": 5,
+          "total": 8,
+          "eligible": 5,
+          "missing": {
+            "response_insufficient_evidence": 3
+          },
+          "paired_n": 2,
+          "paired_mean": 0.939586257157869
+        }
+      }
+    },
+    "advanced": {
+      "by_language": {
+        "fr": {
+          "hit_5": 0.45,
+          "mrr_5": 0.24083333333333332,
+          "all_proofs_5": 0.45,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 10,
+            "unjustified_refusal": 8,
+            "correct_refusal": 5,
+            "invalid_citations": 1,
+            "incorrect_accepted": 1
+          }
+        },
+        "en": {
+          "hit_5": 0.7,
+          "mrr_5": 0.5599999999999999,
+          "all_proofs_5": 0.5,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 10,
+            "correct_refusal": 5,
+            "invalid_citations": 2,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 4
+          }
+        }
+      },
+      "by_category": {
+        "extraction": {
+          "hit_5": 0.7,
+          "mrr_5": 0.47833333333333333,
+          "all_proofs_5": 0.7,
+          "answerable": 20,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 13,
+            "invalid_citations": 2,
+            "incorrect_accepted": 1,
+            "unjustified_refusal": 4
+          }
+        },
+        "comparison": {
+          "hit_5": 0.4,
+          "mrr_5": 0.27,
+          "all_proofs_5": 0.2,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 3,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 2,
+            "invalid_citations": 1
+          }
+        },
+        "calculation": {
+          "hit_5": 0.5,
+          "mrr_5": 0.375,
+          "all_proofs_5": 0.3,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 4,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 2
+          }
+        },
+        "unanswerable": {
+          "hit_5": null,
+          "mrr_5": null,
+          "all_proofs_5": null,
+          "answerable": 0,
+          "unanswerable": 10,
+          "verdicts": {
+            "correct_refusal": 10
+          }
+        }
+      },
+      "components": {
+        "bm25": {
+          "n": 50,
+          "median": 0.0060963500291109085,
+          "p95": 0.010268179990816861
+        },
+        "reranking": {
+          "n": 50,
+          "median": 3.5385105999885127,
+          "p95": 3.9962440300296294
+        },
+        "rrf": {
+          "n": 50,
+          "median": 0.000734050030587241,
+          "p95": 0.0014953649777453392
+        },
+        "total": {
+          "n": 50,
+          "median": 3.5774733499856666,
+          "p95": 4.036110670006019
+        },
+        "vector": {
+          "n": 50,
+          "median": 0.030307649984024465,
+          "p95": 0.04034941499994602
+        }
+      },
+      "french_translation_cached": null,
+      "generation": {
+        "n": 50,
+        "median": 1.5398247500124853,
+        "p95": 39.216856650001134
+      },
+      "ragas": {
+        "context_precision": {
+          "mean": 0.2833333333108333,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.2833333333108333
+        },
+        "context_recall": {
+          "mean": 0.5,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.5
+        },
+        "faithfulness": {
+          "mean": 1.0,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_invalid_citations": 1,
+            "response_insufficient_evidence": 4
+          },
+          "paired_n": 2,
+          "paired_mean": 1.0
+        },
+        "answer_relevancy": {
+          "mean": 0.933917942851233,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_invalid_citations": 1,
+            "response_insufficient_evidence": 4
+          },
+          "paired_n": 2,
+          "paired_mean": 0.9399726580940382
+        }
+      }
+    },
+    "advanced_en": {
+      "by_language": {
+        "fr": {
+          "hit_5": 0.6,
+          "mrr_5": 0.3008333333333334,
+          "all_proofs_5": 0.5,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 12,
+            "unjustified_refusal": 7,
+            "correct_refusal": 5,
+            "invalid_citations": 1
+          }
+        },
+        "en": {
+          "hit_5": 0.7,
+          "mrr_5": 0.5599999999999999,
+          "all_proofs_5": 0.5,
+          "answerable": 20,
+          "unanswerable": 5,
+          "verdicts": {
+            "correct": 10,
+            "correct_refusal": 5,
+            "invalid_citations": 2,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 4
+          }
+        }
+      },
+      "by_category": {
+        "extraction": {
+          "hit_5": 0.7,
+          "mrr_5": 0.5116666666666666,
+          "all_proofs_5": 0.7,
+          "answerable": 20,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 13,
+            "invalid_citations": 2,
+            "incorrect_accepted": 1,
+            "unjustified_refusal": 4
+          }
+        },
+        "comparison": {
+          "hit_5": 0.7,
+          "mrr_5": 0.37333333333333335,
+          "all_proofs_5": 0.3,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 5,
+            "unjustified_refusal": 3,
+            "incorrect_accepted": 1,
+            "invalid_citations": 1
+          }
+        },
+        "calculation": {
+          "hit_5": 0.5,
+          "mrr_5": 0.325,
+          "all_proofs_5": 0.3,
+          "answerable": 10,
+          "unanswerable": 0,
+          "verdicts": {
+            "correct": 4,
+            "unjustified_refusal": 4,
+            "incorrect_accepted": 2
+          }
+        },
+        "unanswerable": {
+          "hit_5": null,
+          "mrr_5": null,
+          "all_proofs_5": null,
+          "answerable": 0,
+          "unanswerable": 10,
+          "verdicts": {
+            "correct_refusal": 10
+          }
+        }
+      },
+      "components": {
+        "bm25": {
+          "n": 50,
+          "median": 0.00771909998729825,
+          "p95": 0.011447855021106079
+        },
+        "reranking": {
+          "n": 50,
+          "median": 3.6112792500061914,
+          "p95": 3.9762963450019013
+        },
+        "rrf": {
+          "n": 50,
+          "median": 0.0012725500273518264,
+          "p95": 0.0017009800096275285
+        },
+        "total": {
+          "n": 50,
+          "median": 3.6654903499875218,
+          "p95": 4.017829495007755
+        },
+        "translation": {
+          "n": 25,
+          "median": 0.0011015000054612756,
+          "p95": 0.0015805599628947674
+        },
+        "vector": {
+          "n": 50,
+          "median": 0.037506649998249486,
+          "p95": 0.04779904999013525
+        }
+      },
+      "french_translation_cached": {
+        "n": 25,
+        "median": 0.0011015000054612756,
+        "p95": 0.0015805599628947674
+      },
+      "generation": {
+        "n": 14,
+        "median": 1.607447799993679,
+        "p95": 27.696099895011866
+      },
+      "ragas": {
+        "context_precision": {
+          "mean": 0.2833333333108333,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.2833333333108333
+        },
+        "context_recall": {
+          "mean": 0.5,
+          "scored": 6,
+          "total": 8,
+          "eligible": 6,
+          "missing": {
+            "no_reference_answer": 2
+          },
+          "paired_n": 6,
+          "paired_mean": 0.5
+        },
+        "faithfulness": {
+          "mean": 1.0,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_invalid_citations": 1,
+            "response_insufficient_evidence": 4
+          },
+          "paired_n": 2,
+          "paired_mean": 1.0
+        },
+        "answer_relevancy": {
+          "mean": 0.933917942851233,
+          "scored": 3,
+          "total": 8,
+          "eligible": 3,
+          "missing": {
+            "response_invalid_citations": 1,
+            "response_insufficient_evidence": 4
+          },
+          "paired_n": 2,
+          "paired_mean": 0.9399726580940382
+        }
+      }
+    }
+  },
+  "translation": {
+    "without_cache_seconds": {
+      "n": 25,
+      "median": 0.907829399977345,
+      "p95": 2.7300775799783876
+    },
+    "tokens": {
+      "candidates_token_count": 761,
+      "prompt_token_count": 2513,
+      "total_token_count": 3274
+    },
+    "estimated_cost_usd": 0.0026564
+  },
+  "ragas_sample_size": 8,
+  "ragas_version": "0.4.4",
+  "ragas_judge": "gemini-3.5-flash-lite",
+  "ragas_usage": {
+    "responses": 114,
+    "unique_valid_inputs": 114,
+    "tokens": {
+      "candidates_token_count": 9611,
+      "prompt_token_count": 211543,
+      "total_token_count": 221154
+    },
+    "latency_seconds": {
+      "n": 114,
+      "median": 1.2456619999720715,
+      "p95": 4.663364544979413
+    },
+    "estimated_cost_usd": 0.0874904
+  }
+}

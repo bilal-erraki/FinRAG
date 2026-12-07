@@ -1,0 +1,29 @@
+[
+  {
+    "filename": "alphabet-2024-10k.pdf",
+    "document": "Alphabet 2024 Form 10-K",
+    "company": "Alphabet Inc.",
+    "year": 2024,
+    "source_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2024/q4/goog-10-k-2024.pdf",
+    "publisher_url": "https://abc.xyz/investor/earnings/",
+    "sha256": "3a2de615984a4fa9fd382fdb1fb3a40dfd17d21b51486f2e03015214b68454a9"
+  },
+  {
+    "filename": "amazon-2024-annual-report.pdf",
+    "document": "Amazon 2024 Annual Report",
+    "company": "Amazon.com, Inc.",
+    "year": 2024,
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2025/ar/Amazon-2024-Annual-Report.pdf",
+    "publisher_url": "https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx",
+    "sha256": "d6c8919af431fbf38d5d92f2060ba8f45d084f26495c6f17ce81232102977908"
+  },
+  {
+    "filename": "apple-2024-10k.pdf",
+    "document": "Apple 2024 Form 10-K",
+    "company": "Apple Inc.",
+    "year": 2024,
+    "source_url": "https://s2.q4cdn.com/470004039/files/doc_financials/2024/q4/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf",
+    "publisher_url": "https://investor.apple.com/investor-relations/default.aspx",
+    "sha256": "ec74758cd767465362c641cf2fd5d8fedd477aed2bf7f62117e67610435dcb88"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "documents": [
+    {
+      "document": "Alphabet 2024 Form 10-K",
+      "company": "Alphabet Inc.",
+      "year": 2024,
+      "filename": "alphabet-2024-10k.pdf",
+      "source_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2024/q4/goog-10-k-2024.pdf",
+      "pages": 99,
+      "usable_pages": 99,
+      "skipped_pages": [],
+      "chunks": 281
+    },
+    {
+      "document": "Amazon 2024 Annual Report",
+      "company": "Amazon.com, Inc.",
+      "year": 2024,
+      "filename": "amazon-2024-annual-report.pdf",
+      "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2025/ar/Amazon-2024-Annual-Report.pdf",
+      "pages": 91,
+      "usable_pages": 90,
+      "skipped_pages": [
+        91
+      ],
+      "chunks": 268
+    },
+    {
+      "document": "Apple 2024 Form 10-K",
+      "company": "Apple Inc.",
+      "year": 2024,
+      "filename": "apple-2024-10k.pdf",
+      "source_url": "https://s2.q4cdn.com/470004039/files/doc_financials/2024/q4/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf",
+      "pages": 121,
+      "usable_pages": 121,
+      "skipped_pages": [],
+      "chunks": 321
+    }
+  ],
+  "document_count": 3,
+  "page_count": 311,
+  "usable_page_count": 310,
+  "chunk_count": 870,
+  "chunk_tokens": {
+    "min": 1,
+    "mean": 287.8149425287356,
+    "median": 320.0,
+    "max": 400
+  },
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "embedding_dimension": 384,
+  "model_max_tokens": 512,
+  "device": "cpu",
+  "cpu_threads": 4,
+  "chunk_size": 400,
+  "chunk_overlap": 60,
+  "batch_size": 16,
+  "collection": "finrag_documents",
+  "vectors_before": 0,
+  "vectors_inserted": 870,
+  "vectors_after": 870,
+  "seconds": {
+    "verify_or_download_pdfs": 0.05815009999787435,
+    "load_model": 3.02364289999241,
+    "extract_and_split": 12.725578800018411,
+    "embed_and_index": 158.3465573999565,
+    "total": 174.1539291999652
+  }
+}
